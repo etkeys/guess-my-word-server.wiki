@@ -1,0 +1,27 @@
+- Need to create account
+- Need to log into account
+- Need to delete account
+- Need to add friend
+- Need to create room with friend
+- Need to view room status
+    - Who's asking/who's answering
+    - Score
+    - Current question
+    - How long
+- Need to submit question to the room
+- Need to submit answers
+    - Automate correct/incorrect checking
+- Need to allow surrender
+- Need to mark word as skipped (snooze)
+- Need to mark work as never show (hide for user)
+- Need to ask for hint
+- Need to view submitted answers
+    - Submitted answers to previous questions should expire.
+    - Is this a vulnerability? Don't want to allow passing of secret messages.
+- Need to view game server info
+    - Version of game server
+    - Min client version
+    - Stats about games?
+        - How many active games
+        - How many total games played
+        - How many words guessed correctly?
